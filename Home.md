@@ -18,6 +18,7 @@
 ## Early Access of the Year Votes
 
 ![award](slay_banner.jpg)
+![award](beatsaber_banner.jpg)
 
 ##  DLC of the Year Votes
 
