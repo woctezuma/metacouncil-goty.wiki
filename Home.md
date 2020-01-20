@@ -1,8 +1,8 @@
-# MetaCouncil's PC Games of the Year Awards
+# MetaCouncil's PC Games of the Year 2018 Awards
 
 ![MetaCouncil GOTY banner](metacouncil-goty-banner.png)
 
-## Game of the Year Votes
+## Games of the Year
 
 ![award](img_2018/hitman2_banner.jpg)
 ![award](img_2018/pillars2_banner.jpg)
@@ -15,15 +15,18 @@
 ![award](img_2018/dragon_banner.jpg)
 ![award](img_2018/subnautica_banner.jpg)
 
-## Early Access of the Year Votes
-
-![award](img_2018/slay_banner.jpg)
-![award](img_2018/beatsaber_banner.jpg)
-
-##  DLC of the Year Votes
+## Ongoing Game of the Year
 
 ![award](img_2018/prey_banner.jpg)
 
-## Disappointment of the Year Votes
+## Early Access of the Year
+
+![award](img_2018/slay_banner.jpg)
+
+## VR Game of the Year
+
+![award](img_2018/beatsaber_banner.jpg)
+
+## Disappointment of the Year
 
 ![award](img_2018/fallout_banner.jpg)
