@@ -19,11 +19,9 @@
 
 ![award](img_2018/prey_banner.jpg)
 
-## Early Access of the Year
+## Early Access Games of the Year
 
 ![award](img_2018/slay_banner.jpg)
-
-## VR Game of the Year
 
 ![award](img_2018/beatsaber_banner.jpg)
 
