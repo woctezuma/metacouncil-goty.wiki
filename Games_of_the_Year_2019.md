@@ -12,7 +12,7 @@
 ![award](img_2019/goty-red.png)
 ![award](img_2019/goty-supraland.png)
 ![award](img_2019/goty-plague.png)
-![award](img_2019/goty-bab.png)
+![award](img_2019/goty-baba.png)
 ![award](img_2019/goty-jedi.png)
 
 ## Ongoing Game of the Year
