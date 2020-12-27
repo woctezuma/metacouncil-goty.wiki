@@ -1,6 +1,6 @@
 # MetaCouncil's PC Games of the Year 2018 Awards
 
-![MetaCouncil GOTY banner](metacouncil-goty-banner.png)
+![MetaCouncil GOTY banner](metacouncil-goty-banner.jpg)
 
 ## Games of the Year
 
@@ -28,3 +28,4 @@
 ## Disappointment of the Year
 
 ![award](img_2018/fallout_banner.jpg)
+
