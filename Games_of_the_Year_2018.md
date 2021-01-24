@@ -1,6 +1,6 @@
 # MetaCouncil's PC Games of the Year 2018 Awards
 
-![MetaCouncil GOTY banner](metacouncil-goty-banner.jpg)
+![MetaCouncil GOTY banner](img_2018/metacouncil-goty-banner.jpg)
 
 ## Games of the Year
 
