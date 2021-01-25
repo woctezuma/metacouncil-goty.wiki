@@ -6,3 +6,9 @@ Results:
 - [GotD 201X](Games_of_the_Decade_201X),
 - [GotY 2020](Games_of_the_Year_2020).
 
+Winners:
+![2018](img_2018/goty-01.jpg)
+![2019](img_2019/goty-01.jpg)
+![201X](img_decade/gotd-01.jpg)
+![2020](img_2020/goty-01.jpg)
+
