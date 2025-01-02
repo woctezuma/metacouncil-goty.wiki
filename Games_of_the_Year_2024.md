@@ -13,9 +13,9 @@
 ![award](img_2024/goty-07.jpg)
 ![award](img_2024/goty-08.jpg)
 ![award](img_2024/goty-09.jpg)
+![award](img_2024/goty-10.jpg)
 ![award](img_2024/goty-11.jpg)
 ![award](img_2024/goty-12.jpg)
-![award](img_2024/goty-13.jpg)
 
 
 ```
