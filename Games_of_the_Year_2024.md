@@ -19,8 +19,8 @@
 
 
 ```
- 1 | **Balatro** (IGDB: [251833](https://www.igdb.com/games/balatro/), released on Feb 20, 2024)
- 2 | **Metaphor: ReFantazio** (IGDB: [26602](https://www.igdb.com/games/metaphor-refantazio/), released on Oct 11, 2024)
+ 1 | **Metaphor: ReFantazio** (IGDB: [26602](https://www.igdb.com/games/metaphor-refantazio/), released on Oct 11, 2024)
+ 2 | **Balatro** (IGDB: [251833](https://www.igdb.com/games/balatro/), released on Feb 20, 2024)
  3 | **Indiana Jones and the Great Circle** (IGDB: [142415](https://www.igdb.com/games/indiana-jones-and-the-great-circle/), released on Dec 09, 2024)
  4 | **Like a Dragon: Infinite Wealth** (IGDB: [217623](https://www.igdb.com/games/like-a-dragon-infinite-wealth/), released on Jan 26, 2024)
  5 | **Persona 3 Reload: Expansion Pass** (IGDB: [289704](https://www.igdb.com/games/persona-3-reload-expansion-pass/), released on Mar 12, 2024)
