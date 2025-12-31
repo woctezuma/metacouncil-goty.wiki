@@ -1,8 +1,6 @@
-# SteamDB-Discord's PC Games of the Year 2025 Awards
+# Awards for 2025
 
-![SteamDB GOTY banner](img_2025/steamdb_goty_2025.jpg)
-
-## Games of the Year
+## GotY 🏆
 
 ![award](img_2025/goty-01.jpg)
 ![award](img_2025/goty-02.jpg)
@@ -14,7 +12,6 @@
 ![award](img_2025/goty-08.jpg)
 ![award](img_2025/goty-09.jpg)
 ![award](img_2025/goty-10.jpg)
-
 
 ```
  1 | **Clair Obscur: Expedition 33** (IGDB: [305152](https://www.igdb.com/games/clair-obscur-expedition-33/), released on Apr 24, 2025)
@@ -29,7 +26,7 @@
 10 | **Battlefield 6** (IGDB: [317407](https://www.igdb.com/games/battlefield-6/), released on Oct 10, 2025)
 ```
 
-## Ongoing Game of the Year
+## Ongoing GotY 🧓
 
 ![award](img_2025/goty-ongoing.jpg)
 
@@ -37,7 +34,7 @@
 1 | **No Man's Sky: Worlds Part II** (IGDB: [329714](https://www.igdb.com/games/no-mans-sky-worlds-part-ii/), released on Jan 29, 2025)
 ```
 
-## Early Access of the Year
+## Early Access GotY 👶
 
 ![award](img_2025/goty-early-access.jpg)
 
@@ -45,7 +42,7 @@
 1 | **Hades II** (IGDB: [228525](https://www.igdb.com/games/hades-ii/), released on Sep 25, 2025)
 ```
 
-## VR Game of the Year
+## VR GotY 🥽
 
 ![award](img_2025/goty-vr.jpg)
 
@@ -53,7 +50,7 @@
 1 | **The Midnight Walk** (IGDB: [317621](https://www.igdb.com/games/the-midnight-walk/), released on May 08, 2025)
 ```
 
-## Disappointment of the Year
+## Disappointing GotY 💩
 
 ![award](img_2025/goty-turd.jpg)
 
